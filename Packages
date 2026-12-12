@@ -1,0 +1,16 @@
+Package: com.torbydino.tornixhello
+Version: 0.0.1-1+debug
+Architecture: iphoneos-arm
+Maintainer: Tornix
+Installed-Size: 56
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/com.torbydino.tornixhello_0.0.1-1+debug_iphoneos-arm.deb
+Size: 2766
+MD5sum: 8dd6b4c39d47eebaaed572a7b83d22cc
+SHA1: fea29267ebf3abf2b58d102d5a5d7fbbcb3ba5ed
+SHA256: 8290547e0a91e9c13b2608f3faeba93f23e6ca9f82803ba1ea9ce599d2db6b0e
+Section: Tweaks
+Description: An awesome MobileSubstrate tweak!
+Author: Tornix
+Name: TornixHello
+
