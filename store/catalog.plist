@@ -12,7 +12,7 @@
 		<key>description</key>
 		<string>Lancia gli uccelli contro le strutture dei maialini in versione HD per iPad.</string>
 		<key>ipaURL</key>
-		<string>https://github.com/Torbydino/torbydino.github.io/releases/download/v1.0.0/Angry%20Birds%20HD%201.6.3.ipa</string>
+		<string>https://github.com/Torbydino/torbydino.github.io/releases/download/v1.0.0/Angry.Birds.HD.1.6.3.ipa</string>
 	</dict>
 	<dict>
 		<key>name</key>
@@ -24,7 +24,7 @@
 		<key>description</key>
 		<string>Costruisci veicoli e macchine volanti per aiutare i maialini a raggiungere l'obiettivo.</string>
 		<key>ipaURL</key>
-		<string>https://github.com/Torbydino/torbydino.github.io/releases/download/v1.0.0/Bad%20Piggies%20HD%201.2.1.ipa</string>
+		<string>https://github.com/Torbydino/torbydino.github.io/releases/download/v1.0.0/Bad.Piggies.HD.1.2.1.ipa</string>
 	</dict>
 	<dict>
 		<key>name</key>
@@ -36,7 +36,7 @@
 		<key>description</key>
 		<string>Avventura ispirata a Rio con nuovi livelli e personaggi.</string>
 		<key>ipaURL</key>
-		<string>https://github.com/Torbydino/torbydino.github.io/releases/download/v1.0.0/Angry%20Birds%20Rio%201.4.3%20iPhoneFan.ipa</string>
+		<string>https://github.com/Torbydino/torbydino.github.io/releases/download/v1.0.0/Angry.Birds.Rio.1.4.3.iPhoneFan.ipa</string>
 	</dict>
 	<dict>
 		<key>name</key>
@@ -48,7 +48,7 @@
 		<key>description</key>
 		<string>Episodi speciali dedicati alle stagioni e alle festività.</string>
 		<key>ipaURL</key>
-		<string>https://github.com/Torbydino/torbydino.github.io/releases/download/v1.0.0/Angry%20Birds%20Seasons%202.5.1%20iPhoneFan.ipa</string>
+		<string>https://github.com/Torbydino/torbydino.github.io/releases/download/v1.0.0/Angry.Birds.Seasons.2.5.1.iPhoneFan.ipa</string>
 	</dict>
 	<dict>
 		<key>name</key>
@@ -60,7 +60,7 @@
 		<key>description</key>
 		<string>Spara gli uccelli tra gravità zero e campi gravitazionali nello spazio.</string>
 		<key>ipaURL</key>
-		<string>https://github.com/Torbydino/torbydino.github.io/releases/download/v1.0.0/Angry%20Birds%20Space%201.4.0%20iPhoneFan.ipa</string>
+		<string>https://github.com/Torbydino/torbydino.github.io/releases/download/v1.0.0/Angry.Birds.Space.1.4.0.iPhoneFan.ipa</string>
 	</dict>
 </array>
 </plist>
