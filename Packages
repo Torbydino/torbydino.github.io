@@ -137,3 +137,19 @@ Author: Tornix
 Depiction: https://torbydino.github.io/depictions/tornixstore/index.html
 Name: TornixStore
 
+Package: com.torbydino.tornixstore
+Version: 1.0-4+debug
+Architecture: iphoneos-arm
+Maintainer: Tornix
+Installed-Size: 5392
+Filename: ./debs/com.torbydino.tornixstore_1.0-4+debug_iphoneos-arm.deb
+Size: 309728
+MD5sum: 580c3e21e36bf81e983d4d6b23f8dcec
+SHA1: 849a8b997fc05fa642a2c6ec1dc8c1a0e6a527c8
+SHA256: 64c210e671816b56296bac41bf327a34f664b97623cb0649dd12000113260790
+Section: Utilities
+Description: An awesome application!
+Author: Tornix
+Depiction: https://torbydino.github.io/depictions/tornixstore/index.html
+Name: TornixStore
+
