@@ -29,3 +29,18 @@ Description: An awesome application!
 Author: Tornix
 Name: TornixStore
 
+Package: com.torbydino.tornixstore
+Version: 0.0.1-5+debug
+Architecture: iphoneos-arm
+Maintainer: Tornix
+Installed-Size: 100
+Filename: ./debs/com.torbydino.tornixstore_0.0.1-5+debug_iphoneos-arm.deb
+Size: 15258
+MD5sum: c92585c2c41912656e7cc8ca410895ad
+SHA1: 929d4f1679e2f8ba14e30770cf462b8b58dee711
+SHA256: fdf8c3f69783e94de64626c10b3d2ca150e253ffcbae162041fa3c2c71f9b967
+Section: Utilities
+Description: An awesome application!
+Author: Tornix
+Name: TornixStore
+
