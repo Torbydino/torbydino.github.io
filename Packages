@@ -14,3 +14,18 @@ Description: An awesome MobileSubstrate tweak!
 Author: Tornix
 Name: TornixHello
 
+Package: com.torbydino.tornixstore
+Version: 0.0.1-1+debug
+Architecture: iphoneos-arm
+Maintainer: Tornix
+Installed-Size: 76
+Filename: ./debs/com.torbydino.tornixstore_0.0.1-1+debug_iphoneos-arm.deb
+Size: 8722
+MD5sum: 688b0cc1fffaff76968c4cbf86bc0c51
+SHA1: 71190d60bee3f555dd11c0511311660f4b6c5a6c
+SHA256: 7f9f4607e113fc727cf915743f0035d4f14e8208db7a5d2d57bff97c26e394f0
+Section: Utilities
+Description: An awesome application!
+Author: Tornix
+Name: TornixStore
+
