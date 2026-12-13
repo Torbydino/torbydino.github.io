@@ -24,7 +24,7 @@
 		<key>description</key>
 		<string>Costruisci veicoli e macchine volanti per aiutare i maialini a raggiungere l'obiettivo.</string>
 		<key>ipaURL</key>
-		<string>https://github.com/Torbydino/torbydino.github.io/releases/download/v1.0.0/Bad.Piggies.HD.1.2.1.ipa</string>
+		<string>https://github.com/Torbydino/torbydino.github.io/releases/download/v1.0.0/Bad.Piggies.HD.1.2.2.1.ipa</string>
 	</dict>
 	<dict>
 		<key>name</key>
@@ -36,7 +36,7 @@
 		<key>description</key>
 		<string>Avventura ispirata a Rio con nuovi livelli e personaggi.</string>
 		<key>ipaURL</key>
-		<string>https://github.com/Torbydino/torbydino.github.io/releases/download/v1.0.0/Angry.Birds.Rio.1.4.3.iPhoneFan.ipa</string>
+		<string>https://github.com/Torbydino/torbydino.github.io/releases/download/v1.0.0/Angry.Birds.Rio.1.4.3.iPhoneFan..ipa</string>
 	</dict>
 	<dict>
 		<key>name</key>
@@ -46,9 +46,9 @@
 		<key>developer</key>
 		<string>Rovio Mobile</string>
 		<key>description</key>
-		<string>Episodi speciali dedicati alle stagioni e alle festività.</string>
+		<string>Episodi speciali dedicati alle stagioni e alle festivita.</string>
 		<key>ipaURL</key>
-		<string>https://github.com/Torbydino/torbydino.github.io/releases/download/v1.0.0/Angry.Birds.Seasons.2.5.1.iPhoneFan.ipa</string>
+		<string>https://github.com/Torbydino/torbydino.github.io/releases/download/v1.0.0/Angry.Birds.Seasons.2.5.1.iPhoneFan..ipa</string>
 	</dict>
 	<dict>
 		<key>name</key>
@@ -58,9 +58,131 @@
 		<key>developer</key>
 		<string>Rovio Mobile</string>
 		<key>description</key>
-		<string>Spara gli uccelli tra gravità zero e campi gravitazionali nello spazio.</string>
+		<string>Spara gli uccelli tra gravita zero e campi gravitazionali nello spazio.</string>
 		<key>ipaURL</key>
-		<string>https://github.com/Torbydino/torbydino.github.io/releases/download/v1.0.0/Angry.Birds.Space.1.4.0.iPhoneFan.ipa</string>
+		<string>https://github.com/Torbydino/torbydino.github.io/releases/download/v1.0.0/Angry.Birds.Space.1.4.0.iPhoneFan..ipa</string>
+	</dict>
+	<dict>
+		<key>name</key>
+		<string>Bloons</string>
+		<key>version</key>
+		<string>1.2.2</string>
+		<key>developer</key>
+		<string>Ninja Kiwi</string>
+		<key>description</key>
+		<string>Scoppia i palloncini con un numero limitato di dardi in puzzle rapidi e precisi.</string>
+		<key>ipaURL</key>
+		<string>https://github.com/Torbydino/torbydino.github.io/releases/download/v1.0.0/Bloons%201.2.2.ipa</string>
+	</dict>
+	<dict>
+		<key>name</key>
+		<string>Cut the Rope</string>
+		<key>version</key>
+		<string>1.9</string>
+		<key>developer</key>
+		<string>ZeptoLab</string>
+		<key>description</key>
+		<string>Taglia le corde al momento giusto per portare le caramelle a Om Nom e raccogliere le stelle.</string>
+		<key>ipaURL</key>
+		<string>https://github.com/Torbydino/torbydino.github.io/releases/download/v1.0.0/Cut%20the%20Rope%201.9.ipa</string>
+	</dict>
+	<dict>
+		<key>name</key>
+		<string>Fruit Ninja</string>
+		<key>version</key>
+		<string>1.0</string>
+		<key>developer</key>
+		<string>Halfbrick Studios</string>
+		<key>description</key>
+		<string>Affetta la frutta a mezz'aria evitando le bombe e concatenando combo.</string>
+		<key>ipaURL</key>
+		<string>https://github.com/Torbydino/torbydino.github.io/releases/download/v1.0.0/Fruit_Ninja_Puss_HD_1.0_.ipa</string>
+	</dict>
+	<dict>
+		<key>name</key>
+		<string>Plants vs. Zombies</string>
+		<key>version</key>
+		<string>1.9.8</string>
+		<key>developer</key>
+		<string>PopCap Games</string>
+		<key>description</key>
+		<string>Difendi il giardino piantando piante d'attacco e di difesa contro ondate di zombi.</string>
+		<key>ipaURL</key>
+		<string>https://github.com/Torbydino/torbydino.github.io/releases/download/v1.0.0/PVZ%201.9.8.ipa</string>
+	</dict>
+	<dict>
+		<key>name</key>
+		<string>Where's My Water?</string>
+		<key>version</key>
+		<string>1.11.1</string>
+		<key>developer</key>
+		<string>Disney</string>
+		<key>description</key>
+		<string>Scava nel terreno e guida l'acqua pulita verso la doccia di Swampy l'alligatore.</string>
+		<key>ipaURL</key>
+		<string>https://github.com/Torbydino/torbydino.github.io/releases/download/v1.0.0/Where's%20My%20Water%201.11.1.ipa</string>
+	</dict>
+</array>
+</plist>
+<dict>
+		<key>name</key>
+		<string>Bloons</string>
+		<key>version</key>
+		<string>1.2.2</string>
+		<key>developer</key>
+		<string>Ninja Kiwi</string>
+		<key>description</key>
+		<string>Scoppia i palloncini con un numero limitato di dardi in puzzle rapidi e precisi.</string>
+		<key>ipaURL</key>
+		<string>https://github.com/Torbydino/torbydino.github.io/releases/download/v1.0.0/Bloons.1.2.2.ipa</string>
+	</dict>
+	<dict>
+		<key>name</key>
+		<string>Cut the Rope</string>
+		<key>version</key>
+		<string>1.9</string>
+		<key>developer</key>
+		<string>ZeptoLab</string>
+		<key>description</key>
+		<string>Taglia le corde al momento giusto per portare le caramelle a Om Nom e raccogliere le stelle.</string>
+		<key>ipaURL</key>
+		<string>https://github.com/Torbydino/torbydino.github.io/releases/download/v1.0.0/Cut.the.Rope.1.9.ipa</string>
+	</dict>
+	<dict>
+		<key>name</key>
+		<string>Fruit Ninja</string>
+		<key>version</key>
+		<string>1.0</string>
+		<key>developer</key>
+		<string>Halfbrick Studios</string>
+		<key>description</key>
+		<string>Affetta la frutta a mezz'aria evitando le bombe e concatenando combo.</string>
+		<key>ipaURL</key>
+		<string>https://github.com/Torbydino/torbydino.github.io/releases/download/v1.0.0/Fruit_Ninja_Puss_HD_1.0_.ipa</string>
+	</dict>
+	<dict>
+		<key>name</key>
+		<string>Plants vs. Zombies</string>
+		<key>version</key>
+		<string>1.9.8</string>
+		<key>developer</key>
+		<string>PopCap Games</string>
+		<key>description</key>
+		<string>Difendi il giardino piantando piante d'attacco e di difesa contro ondate di zombi.</string>
+		<key>ipaURL</key>
+		<string>https://github.com/Torbydino/torbydino.github.io/releases/download/v1.0.0/PVZ.1.9.8.ipa</string>
+	</dict>
+	<dict>
+		<key>name</key>
+		<string>Where's My Water?</string>
+		<key>version</key>
+		<string>1.11.1</string>
+		<key>developer</key>
+		<string>Disney</string>
+		<key>description</key>
+		<string>Scava nel terreno e guida l'acqua pulita verso la doccia di Swampy l'alligatore.</string>
+		<key>ipaURL</key>
+		<string>https://github.com/Torbydino/torbydino.github.io/releases/download/v1.0.0/Where's.My.Water.1.11.1.ipa</string>
 	</dict>
 </array>
 </plist>
