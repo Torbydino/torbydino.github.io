@@ -14,6 +14,38 @@ Description: An awesome MobileSubstrate tweak!
 Author: Tornix
 Name: TornixHello
 
+Package: com.torbydino.tornixhelper
+Version: 1.0.0-1+debug
+Architecture: iphoneos-arm
+Maintainer: Torbydino
+Installed-Size: 60
+Depends: mobilesubstrate, preferenceloader, firmware (>= 6.0)
+Filename: ./debs/com.torbydino.tornixhelper_1.0.0-1+debug_iphoneos-arm.deb
+Size: 2238
+MD5sum: 607ee39a28f7206929309e5c591371fa
+SHA1: bf1cd5c89d52a3d718c7249cd1680b2e4bfcb96a
+SHA256: 8eb672a779c145b18ca1636d61dde506731e4995578d3017076746a88d0b7af1
+Section: Tweaks
+Description: Tweak in SpringBoard che installa sulla Home gli IPA scaricati da TornixStore.
+Author: Torbydino
+Name: Tornix helper
+
+Package: com.torbydino.tornixhelper
+Version: 1.0.0-2+debug
+Architecture: iphoneos-arm
+Maintainer: Torbydino
+Installed-Size: 124
+Depends: mobilesubstrate, preferenceloader, firmware (>= 6.0)
+Filename: ./debs/com.torbydino.tornixhelper_1.0.0-2+debug_iphoneos-arm.deb
+Size: 7378
+MD5sum: 38d864947ff2c3c2ab58e23d6afaa9b6
+SHA1: 541d333a9cd2451bb1fcafe3ac2cda0eaf4bd717
+SHA256: fd111741320003f37c5bcb0d0d1126e78d4b371fe211a94a71ac79c587908cf7
+Section: Tweaks
+Description: Tweak in SpringBoard che installa sulla Home gli IPA scaricati da TornixStore.
+Author: Torbydino
+Name: Tornix helper
+
 Package: com.torbydino.tornixstore
 Version: 0.0.1-1+debug
 Architecture: iphoneos-arm
